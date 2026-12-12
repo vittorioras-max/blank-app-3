@@ -408,5 +408,10 @@
         "role": "assistant",
         "content": "🟢 *METEO SICURO*: vento medio sotto i 15 km/h, raffiche sotto i 20 km/h e nessun temporale nei prossimi 2 giorni. L'ombrellone può rimanere aperto.",
         "timestamp": "2026-12-11 06:02:43"
+    },
+    {
+        "role": "assistant",
+        "content": "🟢 *METEO SICURO*: vento medio sotto i 15 km/h, raffiche sotto i 20 km/h e nessun temporale nei prossimi 2 giorni. L'ombrellone può rimanere aperto.",
+        "timestamp": "2026-12-12 06:02:39"
     }
 ]
